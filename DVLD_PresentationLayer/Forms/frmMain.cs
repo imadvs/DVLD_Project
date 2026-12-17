@@ -34,9 +34,6 @@ namespace DVLD_PresentationLayer.Forms
 
         private void EnableDarkTitleBar()
         {
-            if (!OperatingSystem.IsWindows())
-                return;
-
             int preference = 1;
             if (DwmSetWindowAttribute(Handle, DwmUseImmersiveDarkMode, ref preference, sizeof(int)) != 0)
                 DwmSetWindowAttribute(Handle, DwmUseImmersiveDarkModeLegacy, ref preference, sizeof(int));

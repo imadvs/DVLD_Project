@@ -15,7 +15,6 @@ namespace DVLD_PresentationLayer
         [STAThread]
         static void Main()
         {
-            Application.SetColorMode(SystemColorMode.Dark);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new frmMain());

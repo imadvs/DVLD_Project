@@ -45,7 +45,7 @@ namespace DVLD_PresentationLayer.Properties
                 if ((resourceMan == null))
                 {
                     global::System.Resources.ResourceManager temp =
-                        new global::System.Resources.ResourceManager("DVLD_01 PresentationLayer.Properties.Resources",
+                        new global::System.Resources.ResourceManager("DVLD_PresentationLayer.Properties.Resources",
                             typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
