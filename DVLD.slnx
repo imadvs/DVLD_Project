@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DVLD_01 PresentationLayer/DVLD_01 PresentationLayer.csproj" />
+  <Project Path="DVLD_02 BusinessLayer/DVLD_02 BusinessLayer.csproj" />
+  <Project Path="DVLD_03 DataAccessLayer/DVLD_03 DataAccessLayer.csproj" />
+</Solution>
